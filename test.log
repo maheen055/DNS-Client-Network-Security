@@ -1,0 +1,1375 @@
+connection established
+sending segment 0
+ssthresh = 0
+cwnd = 1
+timeout. retransmitting from 0
+sending segment 0
+all segments up to 1500 removed
+sending segment 1500
+sending segment 3000
+all segments up to 3000 removed
+sending segment 4500
+all segments up to 4500 removed
+sending segment 6000
+sending segment 7500
+all segments up to 6000 removed
+sending segment 9000
+all segments up to 7500 removed
+sending segment 10500
+all segments up to 9000 removed
+sending segment 12000
+sending segment 13500
+all segments up to 10500 removed
+sending segment 15000
+all segments up to 12000 removed
+sending segment 16500
+all segments up to 13500 removed
+sending segment 18000
+all segments up to 15000 removed
+sending segment 19500
+sending segment 21000
+all segments up to 16500 removed
+sending segment 22500
+all segments up to 18000 removed
+sending segment 24000
+all segments up to 19500 removed
+sending segment 25500
+all segments up to 21000 removed
+sending segment 27000
+all segments up to 22500 removed
+sending segment 28500
+sending segment 30000
+all segments up to 24000 removed
+sending segment 31500
+all segments up to 25500 removed
+sending segment 33000
+all segments up to 27000 removed
+sending segment 34500
+all segments up to 28500 removed
+sending segment 36000
+all segments up to 30000 removed
+sending segment 37500
+all segments up to 31500 removed
+sending segment 39000
+sending segment 40500
+all segments up to 33000 removed
+sending segment 42000
+all segments up to 34500 removed
+sending segment 43500
+all segments up to 36000 removed
+sending segment 45000
+all segments up to 37500 removed
+sending segment 46500
+all segments up to 39000 removed
+sending segment 48000
+all segments up to 40500 removed
+sending segment 49500
+all segments up to 42000 removed
+sending segment 51000
+sending segment 52500
+all segments up to 43500 removed
+sending segment 54000
+all segments up to 45000 removed
+sending segment 55500
+all segments up to 46500 removed
+sending segment 57000
+all segments up to 48000 removed
+sending segment 58500
+all segments up to 49500 removed
+sending segment 60000
+all segments up to 51000 removed
+sending segment 61500
+all segments up to 52500 removed
+sending segment 63000
+all segments up to 54000 removed
+sending segment 64500
+sending segment 66000
+all segments up to 55500 removed
+sending segment 67500
+all segments up to 57000 removed
+sending segment 69000
+all segments up to 58500 removed
+sending segment 70500
+all segments up to 60000 removed
+sending segment 72000
+all segments up to 61500 removed
+sending segment 73500
+3 duplicate ACKs received for 61500
+ssthresh = 4
+cwnd = 7
+4 duplicate ACKs received for 61500
+cwnd = 8
+5 duplicate ACKs received for 61500
+cwnd = 9
+6 duplicate ACKs received for 61500
+cwnd = 10
+sending segment 75000
+7 duplicate ACKs received for 61500
+cwnd = 11
+sending segment 76500
+all segments up to 63000 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 4
+ssthresh = 2
+cwnd = 1
+timeout. retransmitting from 63000
+sending segment 63000
+all segments up to 64500 removed
+sending segment 64500
+sending segment 66000
+all segments up to 66000 removed
+sending segment 67500
+all segments up to 67500 removed
+sending segment 69000
+sending segment 70500
+all segments up to 69000 removed
+sending segment 72000
+all segments up to 70500 removed
+sending segment 73500
+all segments up to 72000 removed
+sending segment 75000
+sending segment 76500
+all segments up to 73500 removed
+sending segment 78000
+all segments up to 75000 removed
+sending segment 79500
+all segments up to 76500 removed
+sending segment 81000
+3 duplicate ACKs received for 76500
+ssthresh = 2
+cwnd = 5
+sending segment 82500
+all segments up to 78000 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 2
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 78000
+sending segment 78000
+all segments up to 79500 removed
+sending segment 79500
+sending segment 81000
+all segments up to 81000 removed
+sending segment 82500
+all segments up to 82500 removed
+sending segment 84000
+sending segment 85500
+all segments up to 84000 removed
+sending segment 87000
+all segments up to 85500 removed
+sending segment 88500
+all segments up to 87000 removed
+sending segment 90000
+sending segment 91500
+all segments up to 88500 removed
+sending segment 93000
+all segments up to 90000 removed
+sending segment 94500
+all segments up to 91500 removed
+sending segment 96000
+all segments up to 93000 removed
+sending segment 97500
+sending segment 99000
+all segments up to 94500 removed
+sending segment 100500
+3 duplicate ACKs received for 94500
+ssthresh = 2
+cwnd = 5
+4 duplicate ACKs received for 94500
+cwnd = 6
+sending segment 102000
+all segments up to 96000 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 2
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 96000
+sending segment 96000
+all segments up to 97500 removed
+sending segment 97500
+sending segment 99000
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 97500
+sending segment 97500
+all segments up to 99000 removed
+sending segment 99000
+sending segment 100500
+all segments up to 100500 removed
+sending segment 102000
+all segments up to 102000 removed
+sending segment 103500
+sending segment 105000
+all segments up to 103500 removed
+sending segment 106500
+all segments up to 105000 removed
+sending segment 108000
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 105000
+sending segment 105000
+all segments up to 106500 removed
+sending segment 106500
+sending segment 108000
+all segments up to 108000 removed
+sending segment 109500
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 108000
+sending segment 108000
+all segments up to 109500 removed
+sending segment 109500
+sending segment 111000
+all segments up to 111000 removed
+sending segment 112500
+all segments up to 112500 removed
+sending segment 114000
+sending segment 115500
+all segments up to 114000 removed
+sending segment 117000
+all segments up to 115500 removed
+sending segment 118500
+all segments up to 117000 removed
+sending segment 120000
+sending segment 121500
+all segments up to 118500 removed
+sending segment 123000
+all segments up to 120000 removed
+sending segment 124500
+all segments up to 121500 removed
+sending segment 126000
+all segments up to 123000 removed
+sending segment 127500
+sending segment 129000
+all segments up to 124500 removed
+sending segment 130500
+all segments up to 126000 removed
+sending segment 132000
+all segments up to 127500 removed
+sending segment 133500
+all segments up to 129000 removed
+sending segment 135000
+all segments up to 130500 removed
+sending segment 136500
+sending segment 138000
+3 duplicate ACKs received for 130500
+ssthresh = 3
+cwnd = 6
+4 duplicate ACKs received for 130500
+cwnd = 7
+sending segment 139500
+5 duplicate ACKs received for 130500
+cwnd = 8
+sending segment 141000
+all segments up to 132000 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 3
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 132000
+sending segment 132000
+all segments up to 133500 removed
+sending segment 133500
+sending segment 135000
+all segments up to 135000 removed
+sending segment 136500
+all segments up to 136500 removed
+sending segment 138000
+sending segment 139500
+all segments up to 138000 removed
+sending segment 141000
+all segments up to 139500 removed
+sending segment 142500
+all segments up to 141000 removed
+sending segment 144000
+sending segment 145500
+all segments up to 142500 removed
+sending segment 147000
+all segments up to 144000 removed
+sending segment 148500
+all segments up to 145500 removed
+sending segment 150000
+all segments up to 147000 removed
+sending segment 151500
+sending segment 153000
+all segments up to 148500 removed
+sending segment 154500
+all segments up to 150000 removed
+sending segment 156000
+3 duplicate ACKs received for 150000
+ssthresh = 2
+cwnd = 5
+4 duplicate ACKs received for 150000
+cwnd = 6
+sending segment 157500
+all segments up to 151500 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 2
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 151500
+sending segment 151500
+all segments up to 153000 removed
+sending segment 153000
+sending segment 154500
+all segments up to 154500 removed
+sending segment 156000
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 154500
+sending segment 154500
+all segments up to 156000 removed
+sending segment 156000
+sending segment 157500
+all segments up to 157500 removed
+sending segment 159000
+all segments up to 159000 removed
+sending segment 160500
+sending segment 162000
+all segments up to 160500 removed
+sending segment 163500
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 160500
+sending segment 160500
+all segments up to 162000 removed
+sending segment 162000
+sending segment 163500
+all segments up to 163500 removed
+sending segment 165000
+all segments up to 165000 removed
+sending segment 166500
+sending segment 168000
+all segments up to 166500 removed
+sending segment 169500
+all segments up to 168000 removed
+sending segment 171000
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 168000
+sending segment 168000
+all segments up to 169500 removed
+sending segment 169500
+sending segment 171000
+all segments up to 171000 removed
+sending segment 172500
+all segments up to 172500 removed
+sending segment 174000
+sending segment 175500
+all segments up to 174000 removed
+sending segment 177000
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 174000
+sending segment 174000
+all segments up to 175500 removed
+sending segment 175500
+sending segment 177000
+all segments up to 177000 removed
+sending segment 178500
+all segments up to 178500 removed
+sending segment 180000
+sending segment 181500
+all segments up to 180000 removed
+sending segment 183000
+all segments up to 181500 removed
+sending segment 184500
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 181500
+sending segment 181500
+all segments up to 183000 removed
+sending segment 183000
+sending segment 184500
+all segments up to 184500 removed
+sending segment 186000
+all segments up to 186000 removed
+sending segment 187500
+sending segment 189000
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 186000
+sending segment 186000
+all segments up to 187500 removed
+sending segment 187500
+sending segment 189000
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 187500
+sending segment 187500
+all segments up to 189000 removed
+sending segment 189000
+sending segment 190500
+all segments up to 190500 removed
+sending segment 192000
+all segments up to 192000 removed
+sending segment 193500
+sending segment 195000
+all segments up to 193500 removed
+sending segment 196500
+all segments up to 195000 removed
+sending segment 198000
+all segments up to 196500 removed
+sending segment 199500
+sending segment 201000
+all segments up to 198000 removed
+sending segment 202500
+all segments up to 199500 removed
+sending segment 204000
+ssthresh = 2
+cwnd = 1
+timeout. retransmitting from 199500
+sending segment 199500
+all segments up to 201000 removed
+sending segment 201000
+sending segment 202500
+all segments up to 202500 removed
+sending segment 204000
+all segments up to 204000 removed
+sending segment 205500
+sending segment 207000
+all segments up to 205500 removed
+sending segment 208500
+all segments up to 207000 removed
+sending segment 210000
+all segments up to 208500 removed
+sending segment 211500
+sending segment 213000
+all segments up to 210000 removed
+sending segment 214500
+ssthresh = 2
+cwnd = 1
+timeout. retransmitting from 210000
+sending segment 210000
+all segments up to 211500 removed
+sending segment 211500
+sending segment 213000
+all segments up to 213000 removed
+sending segment 214500
+all segments up to 214500 removed
+sending segment 216000
+sending segment 217500
+all segments up to 216000 removed
+sending segment 219000
+all segments up to 217500 removed
+sending segment 220500
+all segments up to 219000 removed
+sending segment 222000
+sending segment 223500
+all segments up to 220500 removed
+sending segment 225000
+all segments up to 222000 removed
+sending segment 226500
+all segments up to 223500 removed
+sending segment 228000
+all segments up to 225000 removed
+sending segment 229500
+sending segment 231000
+all segments up to 226500 removed
+sending segment 232500
+all segments up to 228000 removed
+sending segment 234000
+all segments up to 229500 removed
+sending segment 235500
+all segments up to 231000 removed
+sending segment 237000
+all segments up to 232500 removed
+sending segment 238500
+sending segment 240000
+all segments up to 234000 removed
+sending segment 241500
+all segments up to 235500 removed
+sending segment 243000
+all segments up to 237000 removed
+sending segment 244500
+3 duplicate ACKs received for 237000
+ssthresh = 3
+cwnd = 6
+4 duplicate ACKs received for 237000
+cwnd = 7
+sending segment 246000
+5 duplicate ACKs received for 237000
+cwnd = 8
+sending segment 247500
+all segments up to 238500 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 3
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 238500
+sending segment 238500
+ssthresh = 0
+cwnd = 1
+timeout. retransmitting from 238500
+sending segment 238500
+all segments up to 240000 removed
+sending segment 240000
+sending segment 241500
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 240000
+sending segment 240000
+all segments up to 241500 removed
+sending segment 241500
+sending segment 243000
+all segments up to 243000 removed
+sending segment 244500
+all segments up to 244500 removed
+sending segment 246000
+sending segment 247500
+all segments up to 246000 removed
+sending segment 249000
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 246000
+sending segment 246000
+all segments up to 247500 removed
+sending segment 247500
+sending segment 249000
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 247500
+sending segment 247500
+all segments up to 249000 removed
+sending segment 249000
+sending segment 250500
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 249000
+sending segment 249000
+all segments up to 250500 removed
+sending segment 250500
+sending segment 252000
+all segments up to 252000 removed
+sending segment 253500
+all segments up to 253500 removed
+sending segment 255000
+sending segment 256500
+all segments up to 255000 removed
+sending segment 258000
+all segments up to 256500 removed
+sending segment 259500
+all segments up to 258000 removed
+sending segment 261000
+sending segment 262500
+all segments up to 259500 removed
+sending segment 264000
+all segments up to 261000 removed
+sending segment 265500
+all segments up to 262500 removed
+sending segment 267000
+all segments up to 264000 removed
+sending segment 268500
+sending segment 270000
+all segments up to 265500 removed
+sending segment 271500
+all segments up to 267000 removed
+sending segment 273000
+all segments up to 268500 removed
+sending segment 274500
+all segments up to 270000 removed
+sending segment 276000
+all segments up to 271500 removed
+sending segment 277500
+sending segment 279000
+all segments up to 273000 removed
+sending segment 280500
+all segments up to 274500 removed
+sending segment 282000
+all segments up to 276000 removed
+sending segment 283500
+all segments up to 277500 removed
+sending segment 285000
+all segments up to 279000 removed
+sending segment 286500
+all segments up to 280500 removed
+sending segment 288000
+sending segment 289500
+all segments up to 282000 removed
+sending segment 291000
+all segments up to 283500 removed
+sending segment 292500
+all segments up to 285000 removed
+sending segment 294000
+all segments up to 286500 removed
+sending segment 295500
+all segments up to 288000 removed
+sending segment 297000
+3 duplicate ACKs received for 288000
+ssthresh = 3
+cwnd = 6
+4 duplicate ACKs received for 288000
+cwnd = 7
+5 duplicate ACKs received for 288000
+cwnd = 8
+sending segment 298500
+6 duplicate ACKs received for 288000
+cwnd = 9
+sending segment 300000
+all segments up to 289500 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 3
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 289500
+sending segment 289500
+all segments up to 291000 removed
+sending segment 291000
+sending segment 292500
+all segments up to 292500 removed
+sending segment 294000
+all segments up to 294000 removed
+sending segment 295500
+sending segment 297000
+all segments up to 295500 removed
+sending segment 298500
+all segments up to 297000 removed
+sending segment 300000
+all segments up to 298500 removed
+sending segment 301500
+sending segment 303000
+all segments up to 300000 removed
+sending segment 304500
+all segments up to 301500 removed
+sending segment 306000
+all segments up to 303000 removed
+sending segment 307500
+all segments up to 304500 removed
+sending segment 309000
+sending segment 310500
+all segments up to 306000 removed
+sending segment 312000
+3 duplicate ACKs received for 306000
+ssthresh = 2
+cwnd = 5
+4 duplicate ACKs received for 306000
+cwnd = 6
+sending segment 313500
+all segments up to 307500 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 2
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 307500
+sending segment 307500
+all segments up to 309000 removed
+sending segment 309000
+sending segment 310500
+all segments up to 310500 removed
+sending segment 312000
+all segments up to 312000 removed
+sending segment 313500
+sending segment 315000
+all segments up to 313500 removed
+sending segment 316500
+all segments up to 315000 removed
+sending segment 318000
+all segments up to 316500 removed
+sending segment 319500
+sending segment 321000
+ssthresh = 2
+cwnd = 1
+timeout. retransmitting from 316500
+sending segment 316500
+all segments up to 318000 removed
+sending segment 318000
+sending segment 319500
+all segments up to 319500 removed
+sending segment 321000
+all segments up to 321000 removed
+sending segment 322500
+sending segment 324000
+all segments up to 322500 removed
+sending segment 325500
+all segments up to 324000 removed
+sending segment 327000
+all segments up to 325500 removed
+sending segment 328500
+sending segment 330000
+all segments up to 327000 removed
+sending segment 331500
+all segments up to 328500 removed
+sending segment 333000
+all segments up to 330000 removed
+sending segment 334500
+all segments up to 331500 removed
+sending segment 336000
+sending segment 337500
+all segments up to 333000 removed
+sending segment 339000
+all segments up to 334500 removed
+sending segment 340500
+3 duplicate ACKs received for 334500
+ssthresh = 2
+cwnd = 5
+4 duplicate ACKs received for 334500
+cwnd = 6
+sending segment 342000
+all segments up to 336000 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 2
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 336000
+sending segment 336000
+all segments up to 337500 removed
+sending segment 337500
+sending segment 339000
+all segments up to 339000 removed
+sending segment 340500
+all segments up to 340500 removed
+sending segment 342000
+sending segment 343500
+all segments up to 342000 removed
+sending segment 345000
+all segments up to 343500 removed
+sending segment 346500
+all segments up to 345000 removed
+sending segment 348000
+sending segment 349500
+all segments up to 346500 removed
+sending segment 351000
+all segments up to 348000 removed
+sending segment 352500
+all segments up to 349500 removed
+sending segment 354000
+all segments up to 351000 removed
+sending segment 355500
+sending segment 357000
+all segments up to 352500 removed
+sending segment 358500
+3 duplicate ACKs received for 352500
+ssthresh = 2
+cwnd = 5
+4 duplicate ACKs received for 352500
+cwnd = 6
+sending segment 360000
+all segments up to 354000 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 2
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 354000
+sending segment 354000
+all segments up to 355500 removed
+sending segment 355500
+sending segment 357000
+all segments up to 357000 removed
+sending segment 358500
+all segments up to 358500 removed
+sending segment 360000
+sending segment 361500
+all segments up to 360000 removed
+sending segment 363000
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 360000
+sending segment 360000
+all segments up to 361500 removed
+sending segment 361500
+sending segment 363000
+all segments up to 363000 removed
+sending segment 364500
+all segments up to 364500 removed
+sending segment 366000
+sending segment 367500
+all segments up to 366000 removed
+sending segment 369000
+all segments up to 367500 removed
+sending segment 370500
+all segments up to 369000 removed
+sending segment 372000
+sending segment 373500
+all segments up to 370500 removed
+sending segment 375000
+all segments up to 372000 removed
+sending segment 376500
+all segments up to 373500 removed
+sending segment 378000
+all segments up to 375000 removed
+sending segment 379500
+sending segment 381000
+all segments up to 376500 removed
+sending segment 382500
+all segments up to 378000 removed
+sending segment 384000
+all segments up to 379500 removed
+sending segment 385500
+all segments up to 381000 removed
+sending segment 387000
+all segments up to 382500 removed
+sending segment 388500
+sending segment 390000
+ssthresh = 3
+cwnd = 1
+timeout. retransmitting from 382500
+sending segment 382500
+ssthresh = 0
+cwnd = 1
+timeout. retransmitting from 382500
+sending segment 382500
+all segments up to 384000 removed
+sending segment 384000
+sending segment 385500
+all segments up to 385500 removed
+sending segment 387000
+all segments up to 387000 removed
+sending segment 388500
+sending segment 390000
+all segments up to 388500 removed
+sending segment 391500
+all segments up to 390000 removed
+sending segment 393000
+all segments up to 391500 removed
+sending segment 394500
+sending segment 396000
+all segments up to 393000 removed
+sending segment 397500
+all segments up to 394500 removed
+sending segment 399000
+all segments up to 396000 removed
+sending segment 400500
+all segments up to 397500 removed
+sending segment 402000
+sending segment 403500
+all segments up to 399000 removed
+sending segment 405000
+all segments up to 400500 removed
+sending segment 406500
+all segments up to 402000 removed
+sending segment 408000
+all segments up to 403500 removed
+sending segment 409500
+all segments up to 405000 removed
+sending segment 411000
+sending segment 412500
+all segments up to 406500 removed
+sending segment 414000
+all segments up to 408000 removed
+sending segment 415500
+all segments up to 409500 removed
+sending segment 417000
+all segments up to 411000 removed
+sending segment 418500
+all segments up to 412500 removed
+sending segment 420000
+all segments up to 414000 removed
+sending segment 421500
+sending segment 423000
+all segments up to 415500 removed
+sending segment 424500
+all segments up to 417000 removed
+sending segment 426000
+3 duplicate ACKs received for 417000
+ssthresh = 3
+cwnd = 6
+4 duplicate ACKs received for 417000
+cwnd = 7
+5 duplicate ACKs received for 417000
+cwnd = 8
+sending segment 427500
+6 duplicate ACKs received for 417000
+cwnd = 9
+sending segment 429000
+all segments up to 418500 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 3
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 418500
+sending segment 418500
+all segments up to 420000 removed
+sending segment 420000
+sending segment 421500
+all segments up to 421500 removed
+sending segment 423000
+all segments up to 423000 removed
+sending segment 424500
+sending segment 426000
+all segments up to 424500 removed
+sending segment 427500
+all segments up to 426000 removed
+sending segment 429000
+all segments up to 427500 removed
+sending segment 430500
+sending segment 432000
+all segments up to 429000 removed
+sending segment 433500
+3 duplicate ACKs received for 429000
+ssthresh = 2
+cwnd = 5
+sending segment 435000
+all segments up to 430500 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 2
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 430500
+sending segment 430500
+all segments up to 432000 removed
+sending segment 432000
+sending segment 433500
+all segments up to 433500 removed
+sending segment 435000
+all segments up to 435000 removed
+sending segment 436500
+sending segment 438000
+all segments up to 436500 removed
+sending segment 439500
+all segments up to 438000 removed
+sending segment 441000
+all segments up to 439500 removed
+sending segment 442500
+sending segment 444000
+all segments up to 441000 removed
+sending segment 445500
+all segments up to 442500 removed
+sending segment 447000
+3 duplicate ACKs received for 442500
+ssthresh = 2
+cwnd = 5
+sending segment 448500
+all segments up to 444000 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 2
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 444000
+sending segment 444000
+all segments up to 445500 removed
+sending segment 445500
+sending segment 447000
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 445500
+sending segment 445500
+all segments up to 447000 removed
+sending segment 447000
+sending segment 448500
+all segments up to 448500 removed
+sending segment 450000
+all segments up to 450000 removed
+sending segment 451500
+sending segment 453000
+all segments up to 451500 removed
+sending segment 454500
+all segments up to 453000 removed
+sending segment 456000
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 453000
+sending segment 453000
+all segments up to 454500 removed
+sending segment 454500
+sending segment 456000
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 454500
+sending segment 454500
+all segments up to 456000 removed
+sending segment 456000
+sending segment 457500
+all segments up to 457500 removed
+sending segment 459000
+all segments up to 459000 removed
+sending segment 460500
+sending segment 462000
+all segments up to 460500 removed
+sending segment 463500
+all segments up to 462000 removed
+sending segment 465000
+all segments up to 463500 removed
+sending segment 466500
+sending segment 468000
+all segments up to 465000 removed
+sending segment 469500
+all segments up to 466500 removed
+sending segment 471000
+all segments up to 468000 removed
+sending segment 472500
+all segments up to 469500 removed
+sending segment 474000
+sending segment 475500
+all segments up to 471000 removed
+sending segment 477000
+3 duplicate ACKs received for 471000
+ssthresh = 2
+cwnd = 5
+4 duplicate ACKs received for 471000
+cwnd = 6
+sending segment 478500
+all segments up to 472500 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 2
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 472500
+sending segment 472500
+all segments up to 474000 removed
+sending segment 474000
+sending segment 475500
+all segments up to 475500 removed
+sending segment 477000
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 475500
+sending segment 475500
+all segments up to 477000 removed
+sending segment 477000
+sending segment 478500
+all segments up to 478500 removed
+sending segment 480000
+all segments up to 480000 removed
+sending segment 481500
+sending segment 483000
+all segments up to 481500 removed
+sending segment 484500
+all segments up to 483000 removed
+sending segment 486000
+all segments up to 484500 removed
+sending segment 487500
+sending segment 489000
+all segments up to 486000 removed
+sending segment 490500
+all segments up to 487500 removed
+sending segment 492000
+all segments up to 489000 removed
+sending segment 493500
+all segments up to 490500 removed
+sending segment 495000
+sending segment 496500
+all segments up to 492000 removed
+sending segment 498000
+all segments up to 493500 removed
+sending segment 499500
+all segments up to 495000 removed
+sending segment 501000
+all segments up to 496500 removed
+sending segment 502500
+all segments up to 498000 removed
+sending segment 504000
+sending segment 505500
+all segments up to 499500 removed
+sending segment 507000
+all segments up to 501000 removed
+sending segment 508500
+all segments up to 502500 removed
+sending segment 510000
+all segments up to 504000 removed
+sending segment 511500
+all segments up to 505500 removed
+sending segment 513000
+all segments up to 507000 removed
+sending segment 514500
+sending segment 516000
+all segments up to 508500 removed
+sending segment 517500
+all segments up to 510000 removed
+sending segment 519000
+all segments up to 511500 removed
+sending segment 520500
+3 duplicate ACKs received for 511500
+ssthresh = 3
+cwnd = 6
+4 duplicate ACKs received for 511500
+cwnd = 7
+5 duplicate ACKs received for 511500
+cwnd = 8
+sending segment 522000
+all segments up to 513000 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 3
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 513000
+sending segment 513000
+ssthresh = 0
+cwnd = 1
+timeout. retransmitting from 513000
+sending segment 513000
+all segments up to 514500 removed
+sending segment 514500
+sending segment 516000
+all segments up to 516000 removed
+sending segment 517500
+all segments up to 517500 removed
+sending segment 519000
+sending segment 520500
+all segments up to 519000 removed
+sending segment 522000
+all segments up to 520500 removed
+sending segment 523500
+all segments up to 522000 removed
+sending segment 525000
+sending segment 526500
+all segments up to 523500 removed
+sending segment 528000
+all segments up to 525000 removed
+sending segment 529500
+all segments up to 526500 removed
+sending segment 531000
+all segments up to 528000 removed
+sending segment 532500
+sending segment 534000
+all segments up to 529500 removed
+sending segment 535500
+all segments up to 531000 removed
+sending segment 537000
+all segments up to 532500 removed
+sending segment 538500
+all segments up to 534000 removed
+sending segment 540000
+all segments up to 535500 removed
+sending segment 541500
+sending segment 543000
+all segments up to 537000 removed
+sending segment 544500
+all segments up to 538500 removed
+sending segment 546000
+all segments up to 540000 removed
+sending segment 547500
+all segments up to 541500 removed
+sending segment 549000
+all segments up to 543000 removed
+sending segment 550500
+all segments up to 544500 removed
+sending segment 552000
+sending segment 553500
+all segments up to 546000 removed
+sending segment 555000
+all segments up to 547500 removed
+sending segment 556500
+all segments up to 549000 removed
+sending segment 558000
+all segments up to 550500 removed
+sending segment 559500
+all segments up to 552000 removed
+sending segment 561000
+all segments up to 553500 removed
+sending segment 562500
+all segments up to 555000 removed
+sending segment 564000
+sending segment 565500
+all segments up to 556500 removed
+sending segment 567000
+all segments up to 558000 removed
+sending segment 568500
+all segments up to 559500 removed
+sending segment 570000
+all segments up to 561000 removed
+sending segment 571500
+all segments up to 562500 removed
+sending segment 573000
+all segments up to 564000 removed
+sending segment 574500
+all segments up to 565500 removed
+sending segment 576000
+all segments up to 567000 removed
+sending segment 577500
+sending segment 579000
+3 duplicate ACKs received for 567000
+ssthresh = 4
+cwnd = 7
+4 duplicate ACKs received for 567000
+cwnd = 8
+5 duplicate ACKs received for 567000
+cwnd = 9
+6 duplicate ACKs received for 567000
+cwnd = 10
+sending segment 580500
+7 duplicate ACKs received for 567000
+cwnd = 11
+sending segment 582000
+8 duplicate ACKs received for 567000
+cwnd = 12
+sending segment 583500
+all segments up to 568500 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 4
+3 duplicate ACKs received for 568500
+ssthresh = 2
+cwnd = 5
+all segments up to 570000 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 2
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 570000
+sending segment 570000
+all segments up to 571500 removed
+sending segment 571500
+sending segment 573000
+all segments up to 573000 removed
+sending segment 574500
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 573000
+sending segment 573000
+all segments up to 574500 removed
+sending segment 574500
+sending segment 576000
+all segments up to 576000 removed
+sending segment 577500
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 576000
+sending segment 576000
+all segments up to 577500 removed
+sending segment 577500
+sending segment 579000
+all segments up to 579000 removed
+sending segment 580500
+all segments up to 580500 removed
+sending segment 582000
+sending segment 583500
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 580500
+sending segment 580500
+all segments up to 582000 removed
+sending segment 582000
+sending segment 583500
+all segments up to 583500 removed
+sending segment 585000
+all segments up to 585000 removed
+sending segment 586500
+sending segment 588000
+all segments up to 586500 removed
+sending segment 589500
+all segments up to 588000 removed
+sending segment 591000
+all segments up to 589500 removed
+sending segment 592500
+sending segment 594000
+all segments up to 591000 removed
+sending segment 595500
+all segments up to 592500 removed
+sending segment 597000
+all segments up to 594000 removed
+sending segment 598500
+all segments up to 595500 removed
+sending segment 600000
+sending segment 601500
+all segments up to 597000 removed
+sending segment 603000
+all segments up to 598500 removed
+sending segment 604500
+all segments up to 600000 removed
+sending segment 606000
+all segments up to 601500 removed
+sending segment 607500
+all segments up to 603000 removed
+sending segment 609000
+sending segment 610500
+all segments up to 604500 removed
+sending segment 612000
+all segments up to 606000 removed
+sending segment 613500
+all segments up to 607500 removed
+sending segment 615000
+all segments up to 609000 removed
+sending segment 616500
+all segments up to 610500 removed
+sending segment 618000
+all segments up to 612000 removed
+sending segment 619500
+sending segment 621000
+all segments up to 613500 removed
+sending segment 622500
+all segments up to 615000 removed
+sending segment 624000
+all segments up to 616500 removed
+sending segment 625500
+all segments up to 618000 removed
+sending segment 627000
+all segments up to 619500 removed
+sending segment 628500
+3 duplicate ACKs received for 619500
+ssthresh = 3
+cwnd = 6
+4 duplicate ACKs received for 619500
+cwnd = 7
+5 duplicate ACKs received for 619500
+cwnd = 8
+sending segment 630000
+6 duplicate ACKs received for 619500
+cwnd = 9
+sending segment 631500
+all segments up to 621000 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 3
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 621000
+sending segment 621000
+all segments up to 622500 removed
+sending segment 622500
+sending segment 624000
+all segments up to 624000 removed
+sending segment 625500
+all segments up to 625500 removed
+sending segment 627000
+sending segment 628500
+all segments up to 627000 removed
+sending segment 630000
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 627000
+sending segment 627000
+all segments up to 628500 removed
+sending segment 628500
+sending segment 630000
+all segments up to 630000 removed
+sending segment 631500
+all segments up to 631500 removed
+sending segment 633000
+sending segment 634500
+all segments up to 633000 removed
+sending segment 636000
+all segments up to 634500 removed
+sending segment 637500
+ssthresh = 1
+cwnd = 1
+timeout. retransmitting from 634500
+sending segment 634500
+all segments up to 636000 removed
+sending segment 636000
+sending segment 637500
+all segments up to 637500 removed
+sending segment 639000
+all segments up to 639000 removed
+sending segment 640500
+sending segment 642000
+all segments up to 640500 removed
+sending segment 643500
+all segments up to 642000 removed
+sending segment 645000
+all segments up to 643500 removed
+sending segment 646500
+sending segment 648000
+all segments up to 645000 removed
+sending segment 649500
+all segments up to 646500 removed
+sending segment 651000
+all segments up to 648000 removed
+sending segment 652500
+all segments up to 649500 removed
+sending segment 654000
+sending segment 655500
+3 duplicate ACKs received for 649500
+ssthresh = 2
+cwnd = 5
+4 duplicate ACKs received for 649500
+cwnd = 6
+sending segment 657000
+all segments up to 651000 removed
+nonduplicate ACK received. exiting fast recovery
+cwnd = 2
+Traceback (most recent call last):
+  File "/home/mininet/lab2/client_starter.py", line 250, in <module>
+    s.run()
+  File "/home/mininet/lab2/client_starter.py", line 235, in run
+    self.send_file()
+  File "/home/mininet/lab2/client_starter.py", line 114, in send_file
+    data, addr = self.sock.recvfrom(4096)
+KeyboardInterrupt
